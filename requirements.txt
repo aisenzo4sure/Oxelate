@@ -1,0 +1,16 @@
+discord.py>=2.4,<3
+aiohttp>=3.9
+aiosqlite>=0.20
+colorama>=0.4.6
+Pillow>=10
+python-chess>=1.999
+pytz>=2024.1
+lavalink>=5,<6
+yarl>=1.9
+psutil>=5.9
+wavelink>=3,<4
+gTTS>=2.5
+jishaku>=2.6
+discord-ext-menus>=1.1
+requests>=2.31
+python-dotenv>=1.0

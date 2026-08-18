@@ -1,0 +1,32 @@
+{
+  "OWNER_IDS": [
+    1511829776262893575,
+    936845863538552842,
+    1340723409159589949,
+    1494082825773650053
+  ],
+  "TOKEN": "",
+  "BotName": "Oxelate",
+  "developerName": "Aisenzo",
+  "developerID": 1511829776262893575,
+  "applicationID": 1366032618788880467,
+  "serverID": 1262684177786994768,
+  "serverLink": "https://discord.gg/oxelate",
+  "websiteURL": "https://oxelate.vercel.app",
+  "inviteURL": "https://discord.com/oauth2/authorize?client_id=1366032618788880467&permissions=8&integration_type=0&scope=bot+applications.commands",
+  "noPrefixRoleID": 1514849048069406800,
+  "premiumRoleID": 1528302185136521246,
+  "logChannelID": 1514849480409612398,
+  "wh_cl": "https://discord.com/api/webhooks/1528299413473202246/5dBWKSgEWCLpTYv3FMyX1v8DCEdURx11XxD5QeH-KRn1Dmqm_DEQt3tme7CE0tkb_rEM",
+  "wh_bl": "https://discord.com/api/webhooks/1528298927823126598/_mlffNlvwaNI6Xm7Ci4VuFmEndkWSazikGaBLFzuYt3aRdAZhm4v8_GaEAK3izHlKd1l",
+  "statusText": ".help | Fortified Guild Controls",
+  "EXTENSIONS": [
+    "jishaku"
+  ],
+  "np": [
+    1511829776262893575,
+    936845863538552842,
+    1340723409159589949,
+    1494082825773650053
+  ]
+}
