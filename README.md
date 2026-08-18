@@ -70,7 +70,7 @@ please open an [Issue](https://github.com/Aisenzo4sure/Oxelate/issues) with evid
 
 ## 📜 License
 
-**Copyright (c) 2025 Aisenzo4sure — All Rights Reserved.**
+**Copyright (c) 2026 Aisenzo4sure — All Rights Reserved.**
 
 See [LICENSE](./LICENSE) for full terms.
 Unauthorized use is a violation of copyright law.
